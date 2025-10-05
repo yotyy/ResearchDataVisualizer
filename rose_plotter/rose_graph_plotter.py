@@ -2,7 +2,7 @@
 import numpy as np
 import matplotlib.pyplot as plt
 from typing import Optional, Sequence, Tuple
-from two_dim_vector_calculator import circular_stats
+from .two_dim_vector_calculator import circular_stats
 import pathlib
 
 
